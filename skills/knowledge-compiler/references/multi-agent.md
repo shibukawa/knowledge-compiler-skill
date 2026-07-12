@@ -6,9 +6,15 @@ Keep expensive reasoning focused on high-level judgment. Use deterministic scrip
 
 Order of preference:
 
-1. Python scripts,
+1. deterministic scripts,
 2. lightweight model or subagent,
 3. main reasoning model.
+
+## GPT-5.6 Programmatic Tool Calling
+
+Use Programmatic Tool Calling only for a bounded reduction stage that batches similar read-only calls and returns a much smaller structured result. Define eligible tools, output fields, evidence, retry limit, and stop condition. Return to direct model judgment for concept boundaries, contradictions, approvals, citations, and final validation.
+
+Do not use it merely because calls are parallel or dependent. Do not rewrite bundled Python scripts in JavaScript to obtain Programmatic Tool Calling: its JavaScript runtime orchestrates eligible Responses API tools and is separate from the skill's local CLI. Consider a CLI migration only after measuring portability, startup, package size, and maintenance cost, with behavior-parity tests for every command.
 
 ## Good Offload Targets
 
@@ -49,7 +55,7 @@ Order of preference:
 Install optional support files from `assets/repository-support/`:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/install_agent_support.py --project .
+python3 skills/knowledge-compiler/scripts/install_agent_support.py --project .
 ```
 
 The support files include:

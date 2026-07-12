@@ -42,26 +42,26 @@ source corpus は小さく安定させます。一方で `.knowledge/.cache/` �
 catalog を compile する:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py compile --project .
+python3 skills/knowledge-compiler/scripts/concept.py compile --project .
 ```
 
 compiled concepts を検索する:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py search --project . access
-python3 .agents/skills/knowledge-compiler/scripts/concept.py search --project . --type api access
+python3 skills/knowledge-compiler/scripts/concept.py search --project . access
+python3 skills/knowledge-compiler/scripts/concept.py search --project . --type api access
 ```
 
 1 つの concept と近い context を表示する:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py show --project . api:access-check --related --reverse
+python3 skills/knowledge-compiler/scripts/concept.py show --project . api:access-check --related --reverse
 ```
 
 人間向け review Markdown を生成する:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py export --project . requirement:access-check --profile review --output review.md
+python3 skills/knowledge-compiler/scripts/concept.py export --project . requirement:access-check --profile review --output review.md
 ```
 
 ## Authoring Rules
@@ -91,7 +91,7 @@ title: Access Check API
 任意の repository support files を install できます。
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/install_agent_support.py --project .
+python3 skills/knowledge-compiler/scripts/install_agent_support.py --project .
 ```
 
 これにより以下のテンプレートが入ります。

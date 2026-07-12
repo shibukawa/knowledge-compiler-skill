@@ -42,26 +42,26 @@ Use `assets/templates/concept.md` when drafting a new concept.
 Compile a catalog:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py compile --project .
+python3 skills/knowledge-compiler/scripts/concept.py compile --project .
 ```
 
 Search compiled concepts:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py search --project . access
-python3 .agents/skills/knowledge-compiler/scripts/concept.py search --project . --type api access
+python3 skills/knowledge-compiler/scripts/concept.py search --project . access
+python3 skills/knowledge-compiler/scripts/concept.py search --project . --type api access
 ```
 
 Show one concept and nearby useful context:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py show --project . api:access-check --related --reverse
+python3 skills/knowledge-compiler/scripts/concept.py show --project . api:access-check --related --reverse
 ```
 
 Export human-facing review Markdown:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/concept.py export --project . requirement:access-check --profile review --output review.md
+python3 skills/knowledge-compiler/scripts/concept.py export --project . requirement:access-check --profile review --output review.md
 ```
 
 ## Authoring Rules
@@ -91,7 +91,7 @@ Rules:
 Install optional repository support files:
 
 ```bash
-python3 .agents/skills/knowledge-compiler/scripts/install_agent_support.py --project .
+python3 skills/knowledge-compiler/scripts/install_agent_support.py --project .
 ```
 
 This installs templates for:
